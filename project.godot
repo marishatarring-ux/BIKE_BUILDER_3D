@@ -3,8 +3,6 @@ config_version=5
 [application]
 config/name="BIKE BUILDER 3D"
 run/main_scene="res://main.tscn"
-config/features=PackedStringArray("4.3", "GL Compatibility")
-config/description="A 3D bicycle assembly simulator prototype."
 
 [display]
 window/size/viewport_width=1280
