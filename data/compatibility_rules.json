@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "principles": [
+    "Only allow a component combination when an explicit verified rule or manufacturer compatibility matrix supports it.",
+    "Unknown compatibility must display '待核实' rather than silently allowing a fit.",
+    "Frame standards must be modeled independently: bottom bracket, headset, axle, brake mount, tire clearance, seatpost diameter and rear spacing.",
+    "A brand match alone does not imply compatibility."
+  ],
+  "checks": [
+    {
+      "name": "speed_match",
+      "description": "Shifter, rear derailleur, cassette and chain speed family must match manufacturer documentation."
+    },
+    {
+      "name": "freehub_match",
+      "description": "Cassette spline interface must match rear hub freehub body."
+    },
+    {
+      "name": "bottom_bracket_match",
+      "description": "Crank spindle standard must match bottom bracket and frame shell."
+    },
+    {
+      "name": "brake_match",
+      "description": "Caliper type, rotor mount, rotor diameter and frame/fork mount must match."
+    },
+    {
+      "name": "axle_match",
+      "description": "Hub axle type and dimensions must match frame/fork."
+    },
+    {
+      "name": "tire_clearance",
+      "description": "Tire measured size must not exceed verified frame/fork clearance."
+    },
+    {
+      "name": "electronic_system_match",
+      "description": "Electronic shifting components must be supported by the exact system generation and wiring/wireless ecosystem."
+    }
+  ]
+}

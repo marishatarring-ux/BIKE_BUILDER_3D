@@ -1,0 +1,341 @@
+{
+  "database_version": "1.1",
+  "title": "BIKE BUILDER 3D Real Components Catalog",
+  "data_policy": {
+    "verified_means": "参数由制造商公开技术资料核对",
+    "unverified_means": "品牌或系列可识别，但具体型号参数尚未完成官方资料核验；游戏不得将其当作已验证规格",
+    "3d_assets": "本数据库不包含厂商官方CAD模型或商标授权文件；游戏内模型需自行制作或取得授权"
+  },
+  "brands": [
+    {
+      "id": "shimano",
+      "name": "SHIMANO",
+      "category": "drivetrain,wheels,brakes",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "sram",
+      "name": "SRAM",
+      "category": "drivetrain,brakes",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "campagnolo",
+      "name": "Campagnolo",
+      "category": "drivetrain,wheels",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "shimano_pro",
+      "name": "PRO",
+      "category": "cockpit,saddles",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "zipp",
+      "name": "ZIPP",
+      "category": "wheels,cockpit",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "enve",
+      "name": "ENVE",
+      "category": "frames,wheels,cockpit",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "dt_swiss",
+      "name": "DT Swiss",
+      "category": "wheels,hubs",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "continental",
+      "name": "Continental",
+      "category": "tires",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "vittoria",
+      "name": "Vittoria",
+      "category": "tires",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "pirelli",
+      "name": "Pirelli",
+      "category": "tires",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "trek",
+      "name": "Trek",
+      "category": "frames,bikes",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "specialized",
+      "name": "Specialized",
+      "category": "frames,bikes",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "category": "frames,bikes",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "canyon",
+      "name": "Canyon",
+      "category": "frames,bikes",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "garmin",
+      "name": "Garmin",
+      "category": "computers,power_meters",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "wahoo",
+      "name": "Wahoo",
+      "category": "computers",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "fizik",
+      "name": "fi'zi:k",
+      "category": "saddles,cockpit",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "selle_italia",
+      "name": "Selle Italia",
+      "category": "saddles",
+      "status": "catalog_seed"
+    },
+    {
+      "id": "favero",
+      "name": "Favero",
+      "category": "power_meters",
+      "status": "catalog_seed"
+    }
+  ],
+  "components": [
+    {
+      "id": "shimano_fc_r9200",
+      "brand_id": "shimano",
+      "brand": "SHIMANO",
+      "series": "DURA-ACE R9200",
+      "model": "FC-R9200",
+      "component_type": "crankset",
+      "speeds_rear": 12,
+      "chain_compatibility": "HG 12-speed",
+      "chainline_mm": 44.5,
+      "pcd_mm": 110,
+      "chainring_options": [
+        "46-36T",
+        "50-34T",
+        "52-36T",
+        "54-40T"
+      ],
+      "verification_status": "verified",
+      "source_name": "Shimano official road crankset specifications",
+      "source_url": "https://productinfo.shimano.com/index.html/spec/road-crankset"
+    },
+    {
+      "id": "shimano_fc_r8100",
+      "brand_id": "shimano",
+      "brand": "SHIMANO",
+      "series": "ULTEGRA R8100",
+      "model": "FC-R8100",
+      "component_type": "crankset",
+      "speeds_rear": 12,
+      "chain_compatibility": "HG 12-speed",
+      "chainline_mm": 44.5,
+      "pcd_mm": 110,
+      "chainring_options": [
+        "46-36T",
+        "50-34T",
+        "52-36T"
+      ],
+      "verification_status": "verified",
+      "source_name": "Shimano official road crankset specifications",
+      "source_url": "https://productinfo.shimano.com/index.html/spec/road-crankset"
+    },
+    {
+      "id": "shimano_fc_r7100",
+      "brand_id": "shimano",
+      "brand": "SHIMANO",
+      "series": "SHIMANO 105 R7100",
+      "model": "FC-R7100",
+      "component_type": "crankset",
+      "speeds_rear": 12,
+      "chain_compatibility": "HG 12-speed",
+      "chainline_mm": 44.5,
+      "pcd_mm": 110,
+      "chainring_options": [
+        "50-34T",
+        "52-36T"
+      ],
+      "verification_status": "verified",
+      "source_name": "Shimano official road crankset specifications",
+      "source_url": "https://productinfo.shimano.com/index.html/spec/road-crankset"
+    },
+    {
+      "id": "shimano_cs_r9200_12",
+      "brand_id": "shimano",
+      "brand": "SHIMANO",
+      "series": "DURA-ACE R9200",
+      "model": "CS-R9200-12",
+      "component_type": "cassette",
+      "speeds": 12,
+      "gear_options": [
+        "11-30T",
+        "11-34T"
+      ],
+      "freehub_standard": "HG spline L2 (ROAD 12-speed dedicated)",
+      "weight_g": {
+        "11-30T": 223,
+        "11-34T": 253
+      },
+      "verification_status": "verified",
+      "source_name": "Shimano official road cassette specifications",
+      "source_url": "https://productinfo.shimano.com/index.html/spec/road-cassette"
+    },
+    {
+      "id": "shimano_cs_r8101_12",
+      "brand_id": "shimano",
+      "brand": "SHIMANO",
+      "series": "ULTEGRA R8100",
+      "model": "CS-R8101-12",
+      "component_type": "cassette",
+      "speeds": 12,
+      "gear_options": [
+        "11-30T",
+        "11-34T"
+      ],
+      "freehub_standard": "HG spline L2 / compatible road HG L where manufacturer chart permits",
+      "weight_g": {
+        "11-30T": 291,
+        "11-34T": 345
+      },
+      "verification_status": "verified",
+      "source_name": "Shimano official road cassette specifications",
+      "source_url": "https://productinfo.shimano.com/index.html/spec/road-cassette"
+    },
+    {
+      "id": "shimano_cs_r7101_12",
+      "brand_id": "shimano",
+      "brand": "SHIMANO",
+      "series": "SHIMANO 105 R7100",
+      "model": "CS-R7101-12",
+      "component_type": "cassette",
+      "speeds": 12,
+      "gear_options": [
+        "11-34T"
+      ],
+      "freehub_standard": "HG spline L2 / compatible road HG L where manufacturer chart permits",
+      "weight_g": {
+        "11-34T": 361
+      },
+      "verification_status": "verified",
+      "source_name": "Shimano official road cassette specifications",
+      "source_url": "https://productinfo.shimano.com/index.html/spec/road-cassette"
+    },
+    {
+      "id": "continental_gp5000",
+      "brand_id": "continental",
+      "brand": "Continental",
+      "series": "Grand Prix 5000",
+      "model": "GP5000",
+      "component_type": "tire",
+      "sizes_verified": [
+        "700x23C",
+        "700x25C",
+        "700x28C"
+      ],
+      "verified_example": {
+        "size": "700x25C",
+        "weight_g": 225,
+        "article": "0101624"
+      },
+      "verification_status": "verified",
+      "source_name": "Continental Bicycle Tire Range 2026/27",
+      "source_url": "https://www.continental-tires.com/content/dam/conti-tires-cms/continental/b2c/downloads/bicycle/TireRange-Bicycle.pdf"
+    }
+  ],
+  "compatibility_rules": [
+    {
+      "id": "shimano_12s_chain_crank",
+      "status": "verified",
+      "rule": "Shimano FC-R9200 / FC-R8100 / FC-R7100 cranksets require HG 12-speed compatible chain according to the listed specification.",
+      "source_url": "https://productinfo.shimano.com/index.html/spec/road-crankset"
+    },
+    {
+      "id": "shimano_r9200_cassette_freehub",
+      "status": "verified",
+      "rule": "CS-R9200-12 uses the dedicated road 12-speed HG spline L2 standard; do not treat it as universally compatible with all HG freehubs.",
+      "source_url": "https://productinfo.shimano.com/index.html/spec/road-cassette"
+    },
+    {
+      "id": "shimano_wheel_freehub_family",
+      "status": "verified",
+      "rule": "Shimano's official road wheel guidance distinguishes DURA-ACE 9200 freehub compatibility from Ultegra 8100 and RS710 backward compatibility. Validate exact wheel and cassette pairing.",
+      "source_url": "https://bike.shimano.com/en-SG/stories/article/shimano-road-wheels-explained.html"
+    }
+  ],
+  "planned_catalog_families": [
+    {
+      "brand": "SRAM",
+      "families": [
+        "RED AXS",
+        "Force AXS",
+        "Rival AXS"
+      ],
+      "status": "needs_official_model_level_verification"
+    },
+    {
+      "brand": "Campagnolo",
+      "families": [
+        "Super Record",
+        "Record",
+        "Chorus"
+      ],
+      "status": "needs_official_model_level_verification"
+    },
+    {
+      "brand": "ZIPP",
+      "families": [
+        "303",
+        "404",
+        "454"
+      ],
+      "status": "needs_official_model_level_verification"
+    },
+    {
+      "brand": "ENVE",
+      "families": [
+        "SES wheel families"
+      ],
+      "status": "needs_official_model_level_verification"
+    },
+    {
+      "brand": "DT Swiss",
+      "families": [
+        "ARC",
+        "ERC",
+        "PRC"
+      ],
+      "status": "needs_official_model_level_verification"
+    },
+    {
+      "brand": "Continental",
+      "families": [
+        "Grand Prix 5000 variants"
+      ],
+      "status": "partially_verified"
+    }
+  ]
+}
