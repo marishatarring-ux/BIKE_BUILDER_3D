@@ -2,74 +2,19 @@ name: Build BIKE BUILDER 3D APK
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-
-permissions:
-  contents: read
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Java
-        uses: actions/setup-java@v4
+      - name: Build Android APK
+        uses: docker://barichello/godot-ci:4.3
         with:
-          distribution: temurin
-          java-version: '17'
-
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android packages
-        run: |
-          sdkmanager --install \
-            "platform-tools" \
-            "platforms;android-34" \
-            "build-tools;34.0.0" \
-            "ndk;23.2.8568313" \
-            "cmake;3.10.2.4988404"
-
-      - name: Download Godot 4.3
-        run: |
-          wget -q https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip
-          unzip -q Godot_v4.3-stable_linux.x86_64.zip -d godot
-          chmod +x godot/Godot_v4.3-stable_linux.x86_64
-
-      - name: Install Android export templates
-        run: |
-          wget -q https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_export_templates.tpz
-          mkdir -p "$HOME/.local/share/godot/export_templates/4.3.stable"
-          mkdir -p /tmp/godot-templates
-          unzip -q Godot_v4.3-stable_export_templates.tpz -d /tmp/godot-templates
-          find /tmp/godot-templates -name android_debug.apk -exec cp {} "$HOME/.local/share/godot/export_templates/4.3.stable/" \;
-          find /tmp/godot-templates -name android_release.apk -exec cp {} "$HOME/.local/share/godot/export_templates/4.3.stable/" \;
-          find /tmp/godot-templates -name android_source.zip -exec cp {} "$HOME/.local/share/godot/export_templates/4.3.stable/" \;
-          echo "4.3.stable" > "$HOME/.local/share/godot/export_templates/4.3.stable/version.txt"
-          test -f "$HOME/.local/share/godot/export_templates/4.3.stable/android_debug.apk"
-
-      - name: Configure Android paths
-        run: |
-          mkdir -p "$HOME/.config/godot"
-          printf '[gd_resource type="EditorSettings" format=3]\n\n[resource]\nexport/android/android_sdk_path = "%s"\nexport/android/java_sdk_path = "%s"\n' "$ANDROID_HOME" "$JAVA_HOME" > "$HOME/.config/godot/editor_settings-4.tres"
-
-      - name: Create debug signing key
-        run: |
-          mkdir -p "$HOME/.android"
-          keytool -genkeypair -keystore "$HOME/.android/debug.keystore" -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
-
-      - name: Export APK
-        env:
-          GODOT_ANDROID_KEYSTORE_DEBUG_PATH: ${{ github.workspace }}/../.android/debug.keystore
-          GODOT_ANDROID_KEYSTORE_DEBUG_USER: androiddebugkey
-          GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD: android
-        run: |
-          mkdir -p build
-          godot/Godot_v4.3-stable_linux.x86_64 --headless --path . --export-debug "Android" build/BIKE_BUILDER_3D.apk
+          entrypoint: /bin/bash
+          args: -c "godot --headless --path . --export-debug Android build/BIKE_BUILDER_3D.apk"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
