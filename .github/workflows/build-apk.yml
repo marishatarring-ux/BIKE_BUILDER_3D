@@ -1,0 +1,34 @@
+
+name: BIKE BUILDER 3D - Android APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.3
+
+    steps:
+      - name: Download project
+        uses: actions/checkout@v4
+
+      - name: Check Android environment
+        run: |
+          godot --version
+          java -version
+          echo "HOME=$HOME"
+          ls -la "$HOME/.local/share/godot/export_templates/4.3.stable/"
+
+      - name: Export APK
+        run: |
+          mkdir -p build
+          godot --headless --path . --export-debug "Android" build/BIKE_BUILDER_3D.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: BIKE-BUILDER-3D-APK
+          path: build/BIKE_BUILDER_3D.apk
+          if-no-files-found: error
